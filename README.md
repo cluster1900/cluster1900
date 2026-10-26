@@ -12,6 +12,7 @@ I like difficult systems because they force the important questions into the ope
 
 [![Website](https://img.shields.io/badge/Website-apexolab.com-0A66C2?style=flat-square)](https://apexolab.com)
 [![vLLM Reader](https://img.shields.io/badge/vLLM%20Reader-vllm__reader-4C6FFF?style=flat-square)](https://cluster1900.github.io/vllm_reader/)
+[![Apexo Code](https://img.shields.io/badge/Apexo%20Code-apexo--code-FF6B35?style=flat-square)](https://cluster1900.github.io/apexo-code/)
 [![X](https://img.shields.io/badge/X-@Wu005887-111111?style=flat-square&logo=x)](https://x.com/Wu005887)
 [![GitHub](https://img.shields.io/badge/GitHub-cluster1900-24292F?style=flat-square&logo=github)](https://github.com/cluster1900)
 
@@ -34,7 +35,7 @@ I like difficult systems because they force the important questions into the ope
 | [Deriw](https://github.com/deriwfi) | An AI-operable perpetual DEX, dedicated Ethereum L3, cross-chain flows, and on-chain trading skills | Solidity, Go, JavaScript |
 | [APDEX](https://github.com/cluster1900/apdex) | An independently engineered multi-chain DEX backend and trading infrastructure project | Go, Node.js, Solana Anchor |
 | [ai-engineering-from-scratch-zh](https://github.com/cluster1900/ai-engineering-from-scratch-zh) | A practical Chinese AI engineering course, from linear algebra to agent systems | Python, TypeScript, Rust, Julia |
-| [apexo-code](https://github.com/cluster1900/apexo-code) | Apexo: an open-source, general-purpose coding agent (TUI, Web & Desktop) with autonomous goals, workflows, persistent memory, command sandboxing, and first-class Gemini, Grok, and multi-provider support | TypeScript, Bun, Rust, Electron, LLM agents |
+| [apexo-code](https://github.com/cluster1900/apexo-code) · [site](https://cluster1900.github.io/apexo-code/) | Apexo: an open-source, general-purpose coding agent (TUI, Web & Desktop) with autonomous goals, workflows, persistent memory, command sandboxing, and first-class Gemini, Grok, and multi-provider support | TypeScript, Bun, Rust, Electron, LLM agents |
 | [lora-asr](https://github.com/cluster1900/lora-asr) | Robust ASR based on Qwen3 1.7B, with an evaluation-first path toward LoRA and routing | Python, Transformers |
 | [eip7702-fulldemo](https://github.com/cluster1900/eip7702-fulldemo) | A complete EIP-7702 gasless transaction demo | Solidity |
 | [ai-engineering-interview-questions-CN](https://github.com/cluster1900/ai-engineering-interview-questions-CN) | Chinese AI engineering interview questions and answers | Markdown |
@@ -103,5 +104,6 @@ Go and Rust services, high-concurrency architecture, TCP/UDP/HTTP, Redis, MongoD
 
 - Website: [apexolab.com](https://apexolab.com)
 - vLLM Reader: [cluster1900.github.io/vllm_reader](https://cluster1900.github.io/vllm_reader/)
+- Apexo Code: [cluster1900.github.io/apexo-code](https://cluster1900.github.io/apexo-code/)
 - X: [@Wu005887](https://x.com/Wu005887)
 - GitHub: [github.com/cluster1900](https://github.com/cluster1900)
