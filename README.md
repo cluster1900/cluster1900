@@ -2,7 +2,7 @@
   <img src="./assets/profile-banner.jpg" alt="Hawk Wu AI systems workspace banner" width="100%" />
 </p>
 
-<h1 align="center">Hawk Wu / cluster1900</h1>
+<h1 align="center">Hawk Wu </h1>
 
 <p align="center">
   <strong>AI systems architect | LLM training and inference | Exchange and Web3 infrastructure</strong>
