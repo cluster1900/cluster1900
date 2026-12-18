@@ -13,12 +13,13 @@ I like difficult systems because they force the important questions into the ope
 [![Website](https://img.shields.io/badge/Website-apexolab.com-0A66C2?style=flat-square)](https://apexolab.com)
 [![vLLM Reader](https://img.shields.io/badge/vLLM%20Reader-vllm__reader-4C6FFF?style=flat-square)](https://cluster1900.github.io/vllm_reader/)
 [![Apexo Code](https://img.shields.io/badge/Apexo%20Code-apexo--code-FF6B35?style=flat-square)](https://cluster1900.github.io/apexo-code/)
+[![Mini LLM](https://img.shields.io/badge/Mini%20LLM-mini--llm-00A67E?style=flat-square)](https://github.com/cluster1900/mini-llm)
 [![X](https://img.shields.io/badge/X-@Wu005887-111111?style=flat-square&logo=x)](https://x.com/Wu005887)
 [![GitHub](https://img.shields.io/badge/GitHub-cluster1900-24292F?style=flat-square&logo=github)](https://github.com/cluster1900)
 
 ## What I am building now
 
-- **[Kimi K3 / DeepSeek-style 1B model training](https://github.com/cluster1900/mini-llm/tree/main/train)**: an ongoing training engineering project. The `train/` workspace implements KDA and MLA attention, routed MoE layers, KV-cache paths, fused kernels, a 4× Tesla V100 FP16/NCCL runner, WSD scheduling, MoE load balancing, telemetry, loss-spike protection, atomic checkpoint recovery, validation, and profiling. Its data pipeline records source and license provenance, converts and cleans heterogeneous corpora, performs exact and near deduplication plus 13-gram decontamination, verifies tokenizer equivalence, writes uint32 shards, audits manifests, and runs real-data smoke tests. Current work is finishing verified data preparation and distributed pretraining readiness, followed by alignment and long-context evaluation.
+- **[Mini Kimi K3 (`mini-llm`)](https://github.com/cluster1900/mini-llm)** · [weights](https://huggingface.co/HawkWu525/Mini-Kimi-K3-1.15B-v1) · [v1.0](https://github.com/cluster1900/mini-llm/releases/tag/v1.0): a 1.15B sparse Latent MoE + hybrid linear/sparse-full attention + multimodal vision-language model (`Mini Kimi K3 v1`) built and trained end-to-end from scratch on 3× Tesla V100-SXM2 32GB. Architecture highlights: 1.15B total / 159.4M active parameters; 13 layers (9 KDA + 4 gated NoPE MLA/CSA2 with chunked incremental KV cache); Latent MoE with 256 routed top-6 + 2 shared experts; 4-way mHC, Engram, MTP; built-in MoonViT-V2 (17.35M params; 224×224 RGB → 64 visual tokens). Verified pipeline: SPDX-verified provenance and 13-gram decontamination → 10B 2K pretraining → 8K extension (154.8M tokens; 8K NIAH 36% → 98%) → bilingual SFT v2 → length-normalized DPO v2 → online verifiable GRPO → MoonViT Stage 1 & 2 multimodal training → frozen-vision GRPO (`mini-k3-v1-1.15b-vl-8k`). Flagship results: 150/150 (100%) 5-depth NIAH at 2K/4K/8K; exact text and multimodal 10-step KV-cache equivalence; CLEVR 48.8% vs 20.0% blind (+28.7 pp) and Visual7W 23.3% vs 10.0% (+13.3 pp); 8K FP16 inference at 5.87 GiB (5.28 GiB image-text).
 - **[vllm_reader](https://github.com/cluster1900/vllm_reader)**: source-level research and runnable experiments for vLLM V1, covering request lifecycle, Engine and EngineCore, scheduling and continuous batching, KV cache and PagedAttention, model execution, async execution and CUDA Graphs, distributed inference, and performance analysis. The [documentation site](https://cluster1900.github.io/vllm_reader/) provides the reading path and rendered examples.
 - **LLM inference infrastructure**: deploying Qwen3.6-35B-A3B FP16 on Ascend NPUs, comparing monolithic and disaggregated Prefill/Decode serving with K3s, GitOps, observability, and benchmarks.
 - **Coding Agent**: developing a practical Rust-based agent harness and exploring tools, memory, context management, evaluation, and reliable execution workflows.
@@ -30,7 +31,7 @@ I like difficult systems because they force the important questions into the ope
 
 | Project | What it explores | Stack |
 | --- | --- | --- |
-| [mini-llm](https://github.com/cluster1900/mini-llm) | Training code, auditable data preparation, distributed pretraining, profiling, and evaluation | Python, PyTorch, CUDA, NCCL |
+| [mini-llm](https://github.com/cluster1900/mini-llm) · [weights](https://huggingface.co/HawkWu525/Mini-Kimi-K3-1.15B-v1) | Mini Kimi K3 v1: 1.15B sparse MoE + hybrid KDA/MLA + MoonViT-V2 trained end-to-end from 10B pretraining and 8K context extension through SFT, DPO, and GRPO | Python, PyTorch, CUDA, NCCL |
 | [vllm_reader](https://github.com/cluster1900/vllm_reader) · [docs](https://cluster1900.github.io/vllm_reader/) | vLLM V1 source architecture, request scheduling, KV cache, execution, distributed inference, and performance experiments | Python, PyTorch, vLLM, CUDA |
 | [Deriw](https://github.com/deriwfi) | An AI-operable perpetual DEX, dedicated Ethereum L3, cross-chain flows, and on-chain trading skills | Solidity, Go, JavaScript |
 | [APDEX](https://github.com/cluster1900/apdex) | An independently engineered multi-chain DEX backend and trading infrastructure project | Go, Node.js, Solana Anchor |
@@ -105,5 +106,6 @@ Go and Rust services, high-concurrency architecture, TCP/UDP/HTTP, Redis, MongoD
 - Website: [apexolab.com](https://apexolab.com)
 - vLLM Reader: [cluster1900.github.io/vllm_reader](https://cluster1900.github.io/vllm_reader/)
 - Apexo Code: [cluster1900.github.io/apexo-code](https://cluster1900.github.io/apexo-code/)
+- Mini LLM: [github.com/cluster1900/mini-llm](https://github.com/cluster1900/mini-llm)
 - X: [@Wu005887](https://x.com/Wu005887)
 - GitHub: [github.com/cluster1900](https://github.com/cluster1900)
